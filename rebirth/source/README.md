@@ -5,8 +5,8 @@ compiled to WebAssembly (`../core.js`). This folder is the complete
 corresponding source of that build, under the GNU General Public License v3.0
 (see `LICENSE`).
 
-- Built from commit a90fd9f920b6e52cf0ba0e64bd449aaace443eac of the firmware repository
-  (branch `master`, 2026-11-25: "Merge pull request #33 from cozycactus/claude/song-list-tempo"), with Emscripten 7.0.0,
+- Built from commit 33f0ddd2ba8bc3440738732516f74337fcba34cf of the firmware repository
+  (branch `master`, 2026-12-17: "Simulator: play Electronic Pulsation with the Studio synths and switchable kick"), with Emscripten 7.0.0,
   by `sim/build.sh web` and checked by `sim/check.sh`.
 - `src/`, `include/`: the firmware, unmodified.
 - `test/fakes/`: host-side stand-ins for the Pico SDK headers.
@@ -16,12 +16,12 @@ corresponding source of that build, under the GNU General Public License v3.0
   checks its SHA-256. The file picker is available if the download fails.
 - `sim/build.sh`: builds the native core and the two WebAssembly modules.
 - `sim/test/`, `sim/check.sh`: checks. The Node checks load the page scripts
-  from `sim/web/`: copy `index.html` and the `.js` files from one level up
+  from `sim/web/`: copy `index.html`, `studio.json` and the `.js` files from one level up
   into `sim/web/` first (without the `?v=` the page adds to their names).
 - `sim/README.md`: what is real, what is modelled, and what the simulator does not show.
 - `sim/vendor/`: how `three.js` and `handmodel.js` one level up are built.
 
-The page scripts (`app.js`, `artist.js`, `device.js`, `rig.js`, `acid.js`,
+The page scripts (`app.js`, `sampler.js`, `artist.js`, `device.js`, `rig.js`, `acid.js`,
 `sh101.js`, `sh101_rom.js`, `handrig.js`, `handplan.js`, `handlayer.js`) are
 served as written, one level up. `dsp.js` there is the x0xb0x filter model from
 [x0xb0x VCF Bench](https://github.com/cozycactus/x0xb0x-vcf-bench), copied

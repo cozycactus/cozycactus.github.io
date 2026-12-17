@@ -1,1 +1,1 @@
-window.SIM_BUILD = {"commit":"a90fd9f920b6e52cf0ba0e64bd449aaace443eac","short":"a90fd9f","date":"2026-11-25T14:09:41+02:00","subject":"Merge pull request #33 from cozycactus/claude/song-list-tempo","dirty":false,"features":31,"emscripten":"7.0.0"};
+window.SIM_BUILD = {"commit":"33f0ddd2ba8bc3440738732516f74337fcba34cf","short":"33f0ddd","date":"2026-12-17T16:43:40+02:00","subject":"Simulator: play Electronic Pulsation with the Studio synths and switchable kick","dirty":false,"features":31,"emscripten":"7.0.0"};
